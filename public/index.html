@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1EB53A">
+<title>SL TEENS CONNECT</title>
+<link rel="stylesheet" href="/public/style.css">
+</head>
+<body class="auth">
+
+<!-- Opening screen: shows for 2 seconds, then Home (or Log in) appears -->
+<div id="splash">
+  <h1>SL TEENS CONNECT</h1>
+  <p class="credit">Developed by Issa mansaray jr</p>
+</div>
+
+<div id="app" hidden>
+  <header class="topbar">
+    <div class="brand">SL TEENS CONNECT</div>
+    <button class="user-chip" id="userChip" data-act="nav" data-to="profile" aria-label="My profile"></button>
+  </header>
+  <main id="view"></main>
+  <nav id="nav" aria-label="Main menu">
+    <div class="inner">
+      <button data-act="nav" data-to="home" id="n-home" aria-label="Home"></button>
+      <button data-act="nav" data-to="search" id="n-search" aria-label="Search"></button>
+      <button class="plus" data-act="create" aria-label="Create"></button>
+      <button data-act="nav" data-to="notifs" id="n-notifs" aria-label="Notifications"></button>
+      <button data-act="nav" data-to="profile" id="n-profile" aria-label="Profile"></button>
+    </div>
+  </nav>
+</div>
+
+<div id="overlay" hidden><div id="sheet" role="dialog" aria-modal="true"></div></div>
+<div id="lightbox" hidden><button data-act="close-lightbox" aria-label="Close">✕</button><img alt=""></div>
+<div id="toast" role="status"></div>
+<input type="file" id="fileInput" accept="image/*" multiple hidden>
+<script src="/public/app.js"></script>
+</body>
+</html>
